@@ -1,0 +1,7 @@
+title: Resume Parsing Code
+description: Resume parsing with spaCy NER and Tesseract OCR, by Malaya Kumar Swain.
+author: Malaya Kumar Swain
+url: "https://malayakumarswain.com"
+baseurl: "/Resume-Parsing-Code"
+exclude:
+  - configuring-a-publishing-source-for-your-github-pages-site.html
